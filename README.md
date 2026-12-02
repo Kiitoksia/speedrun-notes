@@ -15,3 +15,5 @@ Research notes for speedrunning.
   done earlier.
 - [Buying Will Seeds from Jose](persona-5-royal/jose-will-seeds.md): why the skipped seeds aren't for sale on
   12/24 without an optional 2nd Mementos visit, and why the Casino seeds need the 6th barrier open.
+- [Washing Sooty armor at the laundromat](persona-5-royal/laundromat-sooty-armor.md): what every Sooty armor
+  becomes, the odds of the good result (guaranteed for 1–2 items, 75% each for 3), and why pick order doesn't matter.
